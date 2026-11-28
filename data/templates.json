@@ -1,0 +1,588 @@
+{
+  "common": {
+    "theme": {
+      "fonts": {
+        "primary": "var(--font-dm-sans)",
+        "display": "var(--font-jost)"
+      }
+    },
+    "metadata": {
+      "title": "Arcvana Studio | Architecture, Interiors & Turnkey Construction",
+      "description": "Arcvana Studio designs and builds homes, villas and workspaces: architecture, interior design, space planning and turnkey construction under one roof.",
+      "lang": "en"
+    },
+    "company": {
+      "logoText": "Arcvana",
+      "logoSubtext": "Architecture & Interiors",
+      "logoMark": "/images/arcvana-mark.svg",
+      "logoMarkLight": "/images/arcvana-mark-light.svg",
+      "logoMarkWidth": 48,
+      "logoMarkHeight": 48,
+      "contactItems": [
+        {
+          "id": "address",
+          "icon": "TbMapPin",
+          "title": "Our Studio",
+          "value": "123 Design Avenue,\nNew Delhi 110001",
+          "url": "https://www.google.com/maps/search/?api=1&query=123+Design+Avenue+New+Delhi+110001"
+        },
+        {
+          "id": "phone",
+          "icon": "TbPhone",
+          "title": "Call Us",
+          "value": "+91 00000 00000",
+          "url": "tel:+910000000000"
+        },
+        {
+          "id": "email",
+          "icon": "TbMail",
+          "title": "Email Us",
+          "value": "hello@xyz.com",
+          "url": "mailto:hello@xyz.com"
+        },
+        {
+          "id": "hours",
+          "icon": "TbClock",
+          "title": "Studio Hours",
+          "value": "Mon – Sat, 10:00 AM – 7:00 PM"
+        }
+      ],
+      "socialLabel": "Follow Arcvana",
+      "socialLinks": [
+        {
+          "id": "instagram",
+          "icon": "FaInstagram",
+          "label": "Instagram",
+          "url": "https://www.instagram.com/"
+        },
+        {
+          "id": "pinterest",
+          "icon": "FaPinterestP",
+          "label": "Pinterest",
+          "url": "https://www.pinterest.com/"
+        },
+        {
+          "id": "linkedin",
+          "icon": "FaLinkedinIn",
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/"
+        },
+        {
+          "id": "youtube",
+          "icon": "FaYoutube",
+          "label": "YouTube",
+          "url": "https://www.youtube.com/"
+        }
+      ]
+    },
+    "Footer": {
+      "logoUrl": "#home",
+      "homeLabel": "Arcvana Studio — back to top",
+      "about": "An architecture and interiors studio that designs, builds and furnishes calm, lasting spaces for the way people really live and work.",
+      "linkGroups": [
+        {
+          "id": "quick-links",
+          "title": "Quick Links",
+          "links": [
+            {
+              "id": "home",
+              "label": "Home",
+              "url": "#home"
+            },
+            {
+              "id": "about",
+              "label": "About Us",
+              "url": "#about"
+            },
+            {
+              "id": "projects",
+              "label": "Our Projects",
+              "url": "#projects"
+            },
+            {
+              "id": "testimonials",
+              "label": "Testimonials",
+              "url": "#testimonials"
+            },
+            {
+              "id": "contact",
+              "label": "Contact Us",
+              "url": "#contact"
+            }
+          ]
+        },
+        {
+          "id": "services",
+          "title": "Services",
+          "links": [
+            {
+              "id": "architecture",
+              "label": "Architecture",
+              "url": "#services"
+            },
+            {
+              "id": "interiors",
+              "label": "Interior Design",
+              "url": "#services"
+            },
+            {
+              "id": "planning",
+              "label": "Space Planning",
+              "url": "#services"
+            },
+            {
+              "id": "construction",
+              "label": "Turnkey Construction",
+              "url": "#services"
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Get in Touch",
+      "copyrightText": "© {year} Arcvana Studio. All Rights Reserved. Powered by {poweredBy}.",
+      "poweredBy": { "label": "Lestow", "url": "https://lestow.com/" }
+    }
+  },
+  "categories": {
+    "Construction": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "ConstructionHeader1": {
+              "logoUrl": "/",
+              "homeLabel": "Arcvana Studio — back to top",
+              "navLinks": [
+                {
+                  "id": "home",
+                  "label": "Home",
+                  "url": "#home"
+                },
+                {
+                  "id": "about",
+                  "label": "About Us",
+                  "url": "#about"
+                },
+                {
+                  "id": "services",
+                  "label": "Services",
+                  "url": "#services"
+                },
+                {
+                  "id": "projects",
+                  "label": "Projects",
+                  "url": "#projects"
+                },
+                {
+                  "id": "why-us",
+                  "label": "Why Us",
+                  "url": "#why-us"
+                },
+                {
+                  "id": "testimonials",
+                  "label": "Testimonials",
+                  "url": "#testimonials"
+                }
+              ],
+              "button": {
+                "text": "Contact Us",
+                "url": "#contact"
+              },
+              "mainNavLabel": "Main",
+              "mobileNavLabel": "Mobile",
+              "openMenuLabel": "Open menu",
+              "closeMenuLabel": "Close menu"
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "ConstructionHero1": {
+              "id": "home",
+              "label": "Architecture · Interiors · Construction",
+              "titleTop": "We design",
+              "titleAccent": "& build spaces",
+              "titleEnd": "that endure.",
+              "description": "Architects, designers and site engineers under one roof, taking homes, villas and workplaces from the first sketch to the final handover.",
+              "primaryButton": {
+                "text": "Start Your Project",
+                "url": "#contact"
+              },
+              "secondaryButton": {
+                "text": "View Our Work",
+                "url": "#projects"
+              },
+              "image": "/images/hero-walnut-living.webp",
+              "imageAlt": "An open-plan living room with a walnut feature wall, white sofas and an open kitchen behind",
+              "stats": [
+                {
+                  "id": "team",
+                  "value": "40+",
+                  "label": "In-house experts"
+                },
+                {
+                  "id": "projects",
+                  "value": "250+",
+                  "label": "Projects delivered"
+                },
+                {
+                  "id": "cities",
+                  "value": "14",
+                  "label": "Cities served"
+                },
+                {
+                  "id": "clients",
+                  "value": "98%",
+                  "label": "Clients who refer us"
+                }
+              ]
+            }
+          }
+        },
+        "About": {
+          "variants": {
+            "ConstructionAbout1": {
+              "id": "about",
+              "label": "About Us",
+              "titleTop": "Twelve Years of",
+              "titleAccent": "Building With Intent",
+              "description": "Arcvana is a design-led studio of architects, interior designers and site engineers. Design and construction stay under one roof, so what you approve on paper is exactly what gets built.",
+              "pillars": [
+                {
+                  "id": "who",
+                  "icon": "TbBuildingCommunity",
+                  "title": "Who We Are",
+                  "text": "A close team creating timeless, people-centred homes and workplaces."
+                },
+                {
+                  "id": "goal",
+                  "icon": "TbTarget",
+                  "title": "Our Goal",
+                  "text": "Thoughtful, sustainable design that turns your vision into reality."
+                }
+              ],
+              "experience": {
+                "id": "years",
+                "value": "12+",
+                "label": "Years of\ndesign & build"
+              },
+              "image": "/images/about-sunlit-lounge.webp",
+              "imageAlt": "A sunlit living room with a long clerestory window, a low cream sofa and warm wooden accents"
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "ConstructionServices1": {
+              "id": "services",
+              "label": "Our Services",
+              "titleTop": "Design, build, furnish —",
+              "titleAccent": "one studio, start to finish",
+              "description": "Pick a single service or hand us the whole journey. Every project gets one lead designer, one site manager and one clear timeline.",
+              "button": {
+                "text": "Discuss Your Project",
+                "url": "#contact"
+              },
+              "items": [
+                {
+                  "id": "architecture",
+                  "icon": "TbBuildingCommunity",
+                  "title": "Architecture",
+                  "text": "Homes, villas and offices planned around light, climate and the way you use each room.",
+                  "image": "/images/service-architecture.webp",
+                  "imageAlt": "A modern timber-clad house with large glass openings and a garden path"
+                },
+                {
+                  "id": "interiors",
+                  "icon": "TbArmchair2",
+                  "title": "Interior Design",
+                  "text": "Materials, lighting, colour and joinery that make a space feel warm and entirely yours.",
+                  "image": "/images/service-interiors.webp",
+                  "imageAlt": "A warm living room with a beige sofa, woven pendant lights and plants"
+                },
+                {
+                  "id": "planning",
+                  "icon": "TbRulerMeasure",
+                  "title": "Space Planning",
+                  "text": "Smart layouts, storage and circulation drawn to the centimetre before any wall goes up.",
+                  "image": "/images/service-planning.webp",
+                  "imageAlt": "An architect’s hands drawing a floor plan on paper with a ruler"
+                },
+                {
+                  "id": "construction",
+                  "icon": "TbCrane",
+                  "title": "Construction",
+                  "text": "Our own site teams build, finish and hand over, on schedule and on budget.",
+                  "image": "/images/service-construction.webp",
+                  "imageAlt": "A construction team in safety vests standing at the edge of a large building site"
+                }
+              ]
+            }
+          }
+        },
+        "Projects": {
+          "variants": {
+            "ConstructionProjects1": {
+              "id": "projects",
+              "label": "Our Projects",
+              "titleTop": "Spaces we’ve shaped",
+              "titleAccent": "for modern living",
+              "description": "A few recent homes, interiors and hospitality spaces — each planned, designed and built by our own team.",
+              "showLabel": "Show project {n}",
+              "items": [
+                {
+                  "id": "skylight-duplex",
+                  "category": "Residential",
+                  "title": "Skylight Duplex",
+                  "location": "Gurugram",
+                  "year": "2025",
+                  "image": "/images/project-skylight-duplex.webp",
+                  "imageAlt": "A bright double-height living room with a timber staircase, tall windows and soft white sofas"
+                },
+                {
+                  "id": "linen-lounge",
+                  "category": "Interiors",
+                  "title": "Linen House Living",
+                  "location": "New Delhi",
+                  "year": "2025",
+                  "image": "/images/project-linen-lounge.webp",
+                  "imageAlt": "A calm beige living room with a curved sofa, rattan mirrors and soft throws"
+                },
+                {
+                  "id": "ivory-suite",
+                  "category": "Private Suites",
+                  "title": "Ivory Master Suite",
+                  "location": "Noida",
+                  "year": "2024",
+                  "image": "/images/project-ivory-suite.webp",
+                  "imageAlt": "A soft ivory bedroom with an upholstered bed, bench and table lamps"
+                },
+                {
+                  "id": "hospitality",
+                  "category": "Hospitality",
+                  "title": "Teak Lounge & Café",
+                  "location": "Jaipur",
+                  "year": "2023",
+                  "image": "/images/project-hospitality-lounge.webp",
+                  "imageAlt": "A warm lounge with slatted wooden walls, round tables and soft armchairs"
+                },
+                {
+                  "id": "oak-kitchen",
+                  "category": "Kitchen & Dining",
+                  "title": "Oak & Stone Kitchen",
+                  "location": "Pune",
+                  "year": "2023",
+                  "image": "/images/project-oak-kitchen.webp",
+                  "imageAlt": "A white kitchen with oak cabinets, pendant lights and four wooden bar stools"
+                }
+              ]
+            }
+          }
+        },
+        "WhyChoose": {
+          "variants": {
+            "ConstructionWhyChoose1": {
+              "id": "why-us",
+              "label": "Why Choose Us",
+              "titleTop": "Quality you can see,",
+              "titleAccent": "a process you can trust",
+              "description": "We have delivered villas, apartments, offices and hospitality spaces for over a decade, with a design-and-build process that keeps you informed at every step.",
+              "items": [
+                {
+                  "id": "bespoke",
+                  "icon": "TbCube",
+                  "title": "Bespoke Design",
+                  "text": "Every plan is drawn for your site, your family and your budget — never copied from a catalogue."
+                },
+                {
+                  "id": "team",
+                  "icon": "TbUsersGroup",
+                  "title": "In-house Experts",
+                  "text": "Architects, interior designers and site engineers working as one team, with one point of contact for you."
+                },
+                {
+                  "id": "turnkey",
+                  "icon": "TbStack2",
+                  "title": "End-to-End Delivery",
+                  "text": "One contract from concept drawings to key handover, with weekly site updates and a fixed timeline."
+                },
+                {
+                  "id": "sustainable",
+                  "icon": "TbLeaf",
+                  "title": "Built to Last",
+                  "text": "Durable, low-maintenance and eco-conscious materials, backed by a structural warranty on every build."
+                }
+              ],
+              "image": "/images/why-arched-living.webp",
+              "imageAlt": "A bright living room with tall arched windows, oak ceiling beams, a white brick fireplace and cream sofas",
+              "badge": {
+                "id": "warranty",
+                "value": "10 yrs",
+                "label": "Structural warranty"
+              },
+              "button": {
+                "text": "Book a Site Visit",
+                "url": "#contact"
+              }
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "ConstructionTestimonials1": {
+              "id": "testimonials",
+              "label": "Testimonials",
+              "titleTop": "What our",
+              "titleAccent": "clients say",
+              "description": "Real words from homeowners and businesses who trusted us with their spaces.",
+              "ratingLabel": "{stars} out of 5 stars",
+              "prevLabel": "Previous reviews",
+              "nextLabel": "Next reviews",
+              "dotLabel": "Show review {n}",
+              "items": [
+                {
+                  "id": "aditi",
+                  "quote": "They truly listened. Our apartment now feels twice as big, and every corner is both beautiful and practical.",
+                  "name": "Aditi Sharma",
+                  "role": "Homeowner",
+                  "project": "3-BHK interiors, Noida",
+                  "stars": 5,
+                  "image": "/images/review-white-bedroom.webp",
+                  "imageAlt": "A bright white bedroom with a padded headboard wall and warm wooden floor"
+                },
+                {
+                  "id": "rohan",
+                  "quote": "Exceptional attention to detail. Our apartment now feels open, bright and completely like us.",
+                  "name": "Rohan Mehta",
+                  "role": "Homeowner",
+                  "project": "Apartment interiors, Mumbai",
+                  "stars": 5,
+                  "image": "/images/review-sunny-living.webp",
+                  "imageAlt": "A sunny living room with leather and linen sofas, plants and a gallery wall"
+                },
+                {
+                  "id": "neha",
+                  "quote": "A seamless journey from concept to completion. One team, one timeline, and a home we absolutely love.",
+                  "name": "Neha Kapoor",
+                  "role": "Villa owner",
+                  "project": "Villa design & build, Gurugram",
+                  "stars": 5,
+                  "image": "/images/review-beige-lounge.webp",
+                  "imageAlt": "A soft beige lounge with a low sofa, round wooden tables and plants"
+                },
+                {
+                  "id": "vikram",
+                  "quote": "Clear drawings, honest costs and a site that was always clean. We moved in two weeks ahead of schedule.",
+                  "name": "Vikram Rao",
+                  "role": "Homeowner",
+                  "project": "Duplex renovation, Pune",
+                  "stars": 5,
+                  "image": "/images/review-living.webp",
+                  "imageAlt": "A light living room with a cream sectional sofa, round coffee table and wall art"
+                },
+                {
+                  "id": "sana",
+                  "quote": "Our boutique hotel rooms finally feel like a destination. Guests keep asking who designed them.",
+                  "name": "Sana Qureshi",
+                  "role": "Hotel owner",
+                  "project": "Boutique hotel suites, Jaipur",
+                  "stars": 5,
+                  "image": "/images/review-suite.webp",
+                  "imageAlt": "A hotel suite with an upholstered headboard, white bedding and a wooden side table"
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "ConstructionContact1": {
+              "id": "contact",
+              "label": "Contact Us",
+              "titleTop": "Let’s discuss",
+              "titleAccent": "your next project",
+              "description": "Tell us about your space. We reply within one working day.",
+              "image": "/images/contact-beige-living.webp",
+              "imageAlt": "A tall, airy living room in soft beige with an orange armchair, plants and a woven rug",
+              "infoTitle": "Visit or reach us",
+              "form": {
+                "title": "Send us a message",
+                "fields": {
+                  "name": {
+                    "placeholder": "Name *"
+                  },
+                  "email": {
+                    "placeholder": "Email *"
+                  },
+                  "phone": {
+                    "placeholder": "Phone *"
+                  },
+                  "service": {
+                    "placeholder": "Service *",
+                    "options": [
+                      "Architecture",
+                      "Interior Design",
+                      "Space Planning",
+                      "Turnkey Construction",
+                      "Not sure yet"
+                    ]
+                  },
+                  "message": {
+                    "placeholder": "Your project (optional)"
+                  }
+                },
+                "button": "Send Message",
+                "sending": "Sending...",
+                "note": "No spam, ever.",
+                "successTitle": "Thank you, {name}!",
+                "success": "Your message has reached our studio. A designer will be in touch soon.",
+                "closeLabel": "Close message"
+              }
+            }
+          }
+        }
+      },
+      "templateComponents": {
+        "template-1": {
+          "shared": {
+            "Header": "ConstructionHeader1",
+            "Footer": "common.Footer"
+          },
+          "pages": {
+            "home": {
+              "components": [
+                {
+                  "key": "Hero",
+                  "component": "ConstructionHero1"
+                },
+                {
+                  "key": "About",
+                  "component": "ConstructionAbout1"
+                },
+                {
+                  "key": "Services",
+                  "component": "ConstructionServices1"
+                },
+                {
+                  "key": "Projects",
+                  "component": "ConstructionProjects1"
+                },
+                {
+                  "key": "WhyChoose",
+                  "component": "ConstructionWhyChoose1"
+                },
+                {
+                  "key": "Testimonials",
+                  "component": "ConstructionTestimonials1"
+                },
+                {
+                  "key": "Contact",
+                  "component": "ConstructionContact1"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

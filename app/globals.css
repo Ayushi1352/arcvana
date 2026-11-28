@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-primary: Arial, sans-serif;
+  --font-display: Arial, sans-serif;
+
+  /* Arcvana theme: soft ivory and linen with champagne bronze and warm charcoal */
+  /* Warm charcoal (titles, the contact card, the footer) */
+  --color-graphite: #3d3630;
+  --color-graphite-deep: #2d2824;
+  --color-ink: #2b2622;
+  /* warm taupe: the small section labels */
+  --color-taupe: #7a6a58;
+  /* Champagne bronze (buttons, highlighted title words, icons) and its lighter tones (lines, pins, dark backgrounds) */
+  --color-brass: #8f6f42;
+  --color-brass-deep: #775a31;
+  --color-brass-light: #cbb084;
+  --color-brass-soft: #f6efe4;
+
+  /* Text */
+  --color-text: #5d554e;
+  --color-text-soft: #6d655d;
+  --color-text-muted: #948a80;
+  --color-white: #ffffff;
+  --color-white-85: rgba(255, 255, 255, 0.85);
+  --color-white-70: rgba(255, 255, 255, 0.7);
+  --color-white-20: rgba(255, 255, 255, 0.2);
+  --color-white-12: rgba(255, 255, 255, 0.12);
+
+  /* Backgrounds and borders */
+  --color-bg-main: #ffffff;
+  /* the soft linen of the hero, projects and testimonials bands */
+  --color-bg-linen: #f7f2eb;
+  /* Shown on both sides of the page when the screen is wider than 1920px (or the browser is zoomed out). */
+  --color-bg-backdrop: #ede6dc;
+  --color-border: #ece4d9;
+  --color-border-strong: #dccfbf;
+
+  /* Shadows and overlays */
+  --color-shadow-strong: rgba(61, 54, 48, 0.22);
+  --color-overlay: rgba(45, 40, 36, 0.5);
+}
+
+/* Why Us: the active reason's line fills from left to right while it waits for the next one */
+@keyframes why-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
