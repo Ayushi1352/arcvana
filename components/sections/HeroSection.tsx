@@ -9,9 +9,8 @@ import { buttonArrow, buttonClass, buttonSize, outlineButtonClass } from "@/comp
  * Soft linen under a faint drafting grid, with the transparent header on top. On the left the label, the three-line
  * title (the middle line in bronze), the text and two buttons; on the right the warm open-plan living room photo,
  * starting below the header and running to the right edge and the bottom, with a large rounded top-left corner and a
- * thin bronze outline peeking out behind it. Along the bottom a white bar with four numbers lies across both halves.
- * Phones and tablets: text, then the photo (rounded), then the numbers in a
- * two-by-two card (four in a row from 768px).
+ * thin bronze outline peeking out behind it.
+ * Phones and tablets: text, then the photo (rounded).
  */
 export const HeroSection = ({ data }: { data?: HeroData }) => {
   if (!data) return null;
@@ -29,7 +28,7 @@ export const HeroSection = ({ data }: { data?: HeroData }) => {
         className="absolute -left-40 top-1/3 -z-10 size-[26rem] rounded-full border border-[var(--color-brass-light)] opacity-50 lg:-left-[14rem] lg:top-[20rem] lg:size-[48rem] lg:border-[0.125rem]"
       />
 
-      <div className={`pt-[5.75rem] sm:pt-[7.5rem] lg:pt-[10.4rem] ${sectionSpaceBottom} ${sidePadding}`}>
+      <div className={`pt-[5.75rem] sm:pt-[7.5rem] lg:flex lg:min-h-[56rem] lg:flex-col lg:justify-center lg:pt-[10.4rem] ${sectionSpaceBottom} ${sidePadding}`}>
         <div data-reveal className="relative z-10 max-w-[40rem] lg:max-w-[52rem]">
           {/* phones: tighter spacing and no line after the label, so the long label stays on one line */}
           <Eyebrow label={data.label} className="max-sm:tracking-[0.18em] max-sm:[&>span:last-child]:hidden" />
@@ -59,28 +58,7 @@ export const HeroSection = ({ data }: { data?: HeroData }) => {
           <div className="relative aspect-[16/9] overflow-hidden sm:aspect-[16/11] rounded-lg lg:aspect-auto lg:h-full lg:rounded-none lg:rounded-tl-[4rem]">
             <Image src={data.image} alt={data.imageAlt} fill preload quality={80} sizes="(min-width: 1024px) 49vw, 100vw" className="object-cover" />
           </div>
-
         </div>
-
-        <dl
-          data-reveal
-          className="relative z-10 mt-4 grid grid-cols-2 sm:mt-5 overflow-hidden rounded-lg border border-[var(--color-border)] bg-[var(--color-white)] shadow-[0_2.4rem_4rem_-2.6rem_var(--color-shadow-strong)] md:grid-cols-4 lg:mt-[3.6rem] lg:rounded-[0.8rem] lg:border-[0.0625rem]"
-        >
-          {data.stats.map((stat, index) => (
-            <div
-              key={stat.id}
-              className={`flex flex-col-reverse gap-1 px-4 py-3 sm:px-7 sm:py-4 lg:gap-[0.5rem] lg:px-[3rem] lg:py-[2rem] ${
-                index % 2 === 1 ? "border-l border-[var(--color-border)]" : ""
-              } ${index > 1 ? "border-t border-[var(--color-border)] md:border-t-0" : ""} ${index === 2 ? "md:border-l" : ""} lg:border-[var(--color-border)]`}
-            >
-              <dt className="font-sans text-[0.82rem] font-medium text-[var(--color-text-soft)] lg:text-[1.25rem]">{stat.label}</dt>
-              <dd className="flex items-baseline gap-2 font-display text-[1.7rem] font-light leading-none text-[var(--color-ink)] sm:text-[2.4rem] lg:gap-[0.8rem] lg:text-[3.6rem]">
-                {stat.value}
-                <span aria-hidden="true" className="h-0.5 w-5 bg-[var(--color-brass-light)] lg:h-[0.2rem] lg:w-[2.4rem]" />
-              </dd>
-            </div>
-          ))}
-        </dl>
       </div>
     </section>
   );

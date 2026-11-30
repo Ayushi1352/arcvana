@@ -4,8 +4,7 @@ import { SectionTitle } from "@/components/ui/SectionHeading";
 import { scrollMargin, sectionSpace, sidePadding } from "@/components/ui/sectionSpace";
 import { Icon } from "@/components/ui/Icon";
 import { buttonArrow, buttonClass, buttonSize } from "@/components/ui/buttonStyles";
-
-const pad = (n: number) => String(n).padStart(2, "0");
+import { pad } from "@/components/ui/text";
 
 /**
  * The heading on the left with the text and a button on the right (from 1024px up), then four cards: a tall photo with
@@ -46,7 +45,7 @@ export const ServicesSection = ({ data }: { data?: ServicesData }) => {
                 sizes="(min-width: 1024px) 22vw, (min-width: 640px) 46vw, 92vw"
                 className="object-cover transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105"
               />
-              <span aria-hidden="true" className="absolute left-3 top-3 rounded bg-[rgba(255,255,255,0.88)] px-2 py-1 font-display text-[0.8rem] font-medium text-[var(--color-ink)] backdrop-blur-sm lg:left-[1.2rem] lg:top-[1.2rem] lg:rounded-[0.3rem] lg:px-[0.8rem] lg:py-[0.4rem] lg:text-[1.1rem]">
+              <span aria-hidden="true" className="absolute left-3 top-3 rounded bg-[var(--color-white-88)] px-2 py-1 font-display text-[0.8rem] font-medium text-[var(--color-ink)] backdrop-blur-sm lg:left-[1.2rem] lg:top-[1.2rem] lg:rounded-[0.3rem] lg:px-[0.8rem] lg:py-[0.4rem] lg:text-[1.1rem]">
                 {pad(index + 1)}
               </span>
             </div>

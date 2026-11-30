@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import { prefersReducedMotion } from "@/components/ui/reducedMotion";
 
 /**
  * Plays a soft fade-up on every [data-reveal] element the first time it scrolls into view
@@ -12,7 +13,7 @@ import { useEffect } from "react";
  */
 export const ScrollReveal = () => {
   useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (prefersReducedMotion()) return;
 
     const reveals = new Map<Element, Animation>();
     const observer = new IntersectionObserver(

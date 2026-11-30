@@ -6,7 +6,7 @@ import { ProjectCaption } from "@/components/sections/ProjectCaption";
 import { ProjectsAccordion } from "@/components/sections/ProjectsAccordion";
 
 /**
- * On mist grey: the heading on the left, the text on the right (from 1024px up). Then the projects:
+ * On soft linen: the heading on the left, the text on the right (from 1024px up). Then the projects:
  * from 1024px up a full-width row of tall panels where the chosen one (hover, focus or click) opens wide and shows its
  * details while the others stay narrow (ProjectsAccordion); phones and tablets: cards that scroll sideways and snap.
  */
@@ -27,7 +27,7 @@ export const ProjectsSection = ({ data }: { data?: ProjectsData }) => {
         {data.items.map((item) => (
           <li key={item.id} className="relative aspect-[4/4.6] w-[80%] shrink-0 snap-start overflow-hidden rounded-lg sm:w-[46%] md:w-[40%]">
             <Image src={item.image} alt={item.imageAlt} fill quality={80} sizes="(min-width: 640px) 46vw, 80vw" className="object-cover" />
-            <div aria-hidden="true" className="absolute inset-0 bg-[linear-gradient(to_top,rgba(45,40,36,0.88),rgba(45,40,36,0.1)_55%,transparent)]" />
+            <div aria-hidden="true" className="absolute inset-0 bg-[linear-gradient(to_top,var(--color-photo-fade-strong),var(--color-photo-fade-soft)_55%,transparent)]" />
             <ProjectCaption item={item} className="absolute inset-x-0 bottom-0 p-5" />
           </li>
         ))}

@@ -23,22 +23,22 @@
           "id": "address",
           "icon": "TbMapPin",
           "title": "Our Studio",
-          "value": "123 Design Avenue,\nNew Delhi 110001",
-          "url": "https://www.google.com/maps/search/?api=1&query=123+Design+Avenue+New+Delhi+110001"
+          "value": "123 Main Street,\nNew York, NY 10001",
+          "url": "https://www.google.com/maps/search/?api=1&query=123+Main+Street+New+York+NY+10001"
         },
         {
           "id": "phone",
           "icon": "TbPhone",
           "title": "Call Us",
-          "value": "+91 00000 00000",
-          "url": "tel:+910000000000"
+          "value": "+1 0000000000",
+          "url": "tel:+10000000000"
         },
         {
           "id": "email",
           "icon": "TbMail",
           "title": "Email Us",
-          "value": "hello@xyz.com",
-          "url": "mailto:hello@xyz.com"
+          "value": "info@xyz.com",
+          "url": "mailto:info@xyz.com"
         },
         {
           "id": "hours",
@@ -83,64 +83,21 @@
         {
           "id": "quick-links",
           "title": "Quick Links",
-          "links": [
-            {
-              "id": "home",
-              "label": "Home",
-              "url": "#home"
-            },
-            {
-              "id": "about",
-              "label": "About Us",
-              "url": "#about"
-            },
-            {
-              "id": "projects",
-              "label": "Our Projects",
-              "url": "#projects"
-            },
-            {
-              "id": "testimonials",
-              "label": "Testimonials",
-              "url": "#testimonials"
-            },
-            {
-              "id": "contact",
-              "label": "Contact Us",
-              "url": "#contact"
-            }
-          ]
+          "linkIds": ["home", "about", "services"]
         },
         {
-          "id": "services",
-          "title": "Services",
-          "links": [
-            {
-              "id": "architecture",
-              "label": "Architecture",
-              "url": "#services"
-            },
-            {
-              "id": "interiors",
-              "label": "Interior Design",
-              "url": "#services"
-            },
-            {
-              "id": "planning",
-              "label": "Space Planning",
-              "url": "#services"
-            },
-            {
-              "id": "construction",
-              "label": "Turnkey Construction",
-              "url": "#services"
-            }
-          ]
+          "id": "explore",
+          "title": "Explore",
+          "linkIds": ["projects", "why-us", "testimonials"]
         }
       ],
       "contactTitle": "Get in Touch",
+      "contactIds": ["address", "phone", "email"],
       "copyrightText": "© {year} Arcvana Studio. All Rights Reserved. Powered by {poweredBy}.",
-      "poweredBy": { "label": "Lestow", "url": "https://lestow.com/" }
+      "poweredBy": {
+        "label": "Lestow",
+        "url": "https://lestow.com/"
+      }
     }
   },
   "categories": {
@@ -174,7 +131,7 @@
                 },
                 {
                   "id": "why-us",
-                  "label": "Why Us",
+                  "label": "Why Choose Us",
                   "url": "#why-us"
                 },
                 {
@@ -212,29 +169,7 @@
                 "url": "#projects"
               },
               "image": "/images/hero-walnut-living.webp",
-              "imageAlt": "An open-plan living room with a walnut feature wall, white sofas and an open kitchen behind",
-              "stats": [
-                {
-                  "id": "team",
-                  "value": "40+",
-                  "label": "In-house experts"
-                },
-                {
-                  "id": "projects",
-                  "value": "250+",
-                  "label": "Projects delivered"
-                },
-                {
-                  "id": "cities",
-                  "value": "14",
-                  "label": "Cities served"
-                },
-                {
-                  "id": "clients",
-                  "value": "98%",
-                  "label": "Clients who refer us"
-                }
-              ]
+              "imageAlt": "An open-plan living room with a walnut feature wall, white sofas and an open kitchen behind"
             }
           }
         },
@@ -243,7 +178,7 @@
             "ConstructionAbout1": {
               "id": "about",
               "label": "About Us",
-              "titleTop": "Twelve Years of",
+              "titleTop": "12+ Years of",
               "titleAccent": "Building With Intent",
               "description": "Arcvana is a design-led studio of architects, interior designers and site engineers. Design and construction stay under one roof, so what you approve on paper is exactly what gets built.",
               "pillars": [
@@ -261,7 +196,6 @@
                 }
               ],
               "experience": {
-                "id": "years",
                 "value": "12+",
                 "label": "Years of\ndesign & build"
               },
@@ -385,7 +319,7 @@
               "label": "Why Choose Us",
               "titleTop": "Quality you can see,",
               "titleAccent": "a process you can trust",
-              "description": "We have delivered villas, apartments, offices and hospitality spaces for over a decade, with a design-and-build process that keeps you informed at every step.",
+              "description": "We have delivered villas, apartments, offices and hospitality spaces for 12+ years, with a design-and-build process that keeps you informed at every step.",
               "items": [
                 {
                   "id": "bespoke",
@@ -415,7 +349,7 @@
               "image": "/images/why-arched-living.webp",
               "imageAlt": "A bright living room with tall arched windows, oak ceiling beams, a white brick fireplace and cream sofas",
               "badge": {
-                "id": "warranty",
+                "icon": "TbShieldCheck",
                 "value": "10 yrs",
                 "label": "Structural warranty"
               },
@@ -508,32 +442,38 @@
                 "title": "Send us a message",
                 "fields": {
                   "name": {
-                    "placeholder": "Name *"
+                    "placeholder": "Name *",
+                    "icon": "TbUser"
                   },
                   "email": {
-                    "placeholder": "Email *"
+                    "placeholder": "Email *",
+                    "icon": "TbMail"
                   },
                   "phone": {
-                    "placeholder": "Phone *"
+                    "placeholder": "Phone *",
+                    "icon": "TbPhone"
                   },
                   "service": {
                     "placeholder": "Service *",
+                    "icon": "TbLayoutGrid",
                     "options": [
                       "Architecture",
                       "Interior Design",
                       "Space Planning",
-                      "Turnkey Construction",
+                      "Construction",
                       "Not sure yet"
                     ]
                   },
                   "message": {
-                    "placeholder": "Your project (optional)"
+                    "placeholder": "Your project (optional)",
+                    "icon": "TbMessage2"
                   }
                 },
                 "button": "Send Message",
                 "sending": "Sending...",
                 "note": "No spam, ever.",
                 "successTitle": "Thank you, {name}!",
+                "successTitleNoName": "Thank you!",
                 "success": "Your message has reached our studio. A designer will be in touch soon.",
                 "closeLabel": "Close message"
               }

@@ -4,7 +4,7 @@ import { scrollMargin, sectionSpace } from "@/components/ui/sectionSpace";
 import { TestimonialsCarousel } from "@/components/sections/TestimonialsCarousel";
 
 /**
- * On mist grey: the centred heading, then the reviews in a carousel (TestimonialsCarousel): each card has the photo of
+ * On soft linen: the centred heading, then the reviews in a carousel (TestimonialsCarousel): each card has the photo of
  * the finished space with the project's name on it, five stars, the review, and the client's initials, name and role.
  * Arrows and dots under the cards move it; on touch screens the cards can also be swiped.
  * Phones: one card (with a peek of the next); tablets: two; from 1024px up: three.

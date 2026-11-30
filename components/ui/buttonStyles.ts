@@ -7,7 +7,7 @@ export const buttonSize =
  * warm charcoal (a fading layer, so the colour changes smoothly)
  */
 export const buttonClass =
-  "group relative isolate inline-flex items-center justify-center overflow-hidden whitespace-nowrap bg-[var(--color-brass)] font-sans font-semibold tracking-[0.02em] text-[var(--color-white)] shadow-[0_0.8rem_1.6rem_-1rem_rgba(143,111,66,0.55)] transition-[transform,color] duration-300 before:absolute before:inset-0 before:-z-10 before:bg-[var(--color-graphite)] before:opacity-0 before:transition-opacity before:duration-300 hover:-translate-y-0.5 hover:text-[var(--color-white)] hover:before:opacity-100 disabled:cursor-wait disabled:opacity-80";
+  "group relative isolate inline-flex items-center justify-center overflow-hidden whitespace-nowrap bg-[var(--color-brass)] font-sans font-semibold tracking-[0.02em] text-[var(--color-white)] shadow-[0_0.8rem_1.6rem_-1rem_var(--color-shadow-brass)] transition-[transform,color] duration-300 before:absolute before:inset-0 before:-z-10 before:bg-[var(--color-graphite)] before:opacity-0 before:transition-opacity before:duration-300 hover:-translate-y-0.5 hover:text-[var(--color-white)] hover:before:opacity-100 disabled:cursor-wait disabled:opacity-80";
 
 /** Outlined charcoal button on a light background ("View Our Work"): fills charcoal on hover */
 export const outlineButtonClass =

@@ -3,14 +3,13 @@ import type { CompanyData, ContactData } from "@/types/templates.types";
 import { SectionTitle } from "@/components/ui/SectionHeading";
 import { scrollMargin, sectionSpace, sidePadding } from "@/components/ui/sectionSpace";
 import { Icon } from "@/components/ui/Icon";
+import { external } from "@/components/ui/links";
 import { EnquiryForm } from "@/components/sections/EnquiryForm";
 
-const external = (url: string) => (url.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {});
-
 /**
- * On the left a tall photo of an airy beige living room with a warm charcoal card over its lower right edge holding the studio's
- * address, phone, e-mail and hours (bronze icons in outlined squares). On the right the label, title and text, then the
- * message form. Phones and tablets: the heading and form first, then the photo with the card overlapping its bottom.
+ * On the left a photo of an airy beige living room and, below it, a warm charcoal card holding the studio's address, phone,
+ * e-mail and hours (bronze icons in outlined squares) two by two. On the right the label, title and text, then the message
+ * form. Phones and tablets: the heading and form first, then the photo and the card.
  */
 export const ContactSection = ({ data, company }: { data?: ContactData; company: CompanyData }) => {
   if (!data) return null;
@@ -18,15 +17,15 @@ export const ContactSection = ({ data, company }: { data?: ContactData; company:
   return (
     <section id={data.id} className={`bg-[var(--color-bg-main)] ${scrollMargin} ${sectionSpace}`}>
       <div className={`mx-auto grid max-w-[44rem] gap-8 sm:gap-10 lg:max-w-none lg:grid-cols-[54rem_1fr] lg:gap-[9rem] ${sidePadding}`}>
-        <div data-reveal className="relative order-2 lg:order-1">
-          <div className="relative aspect-[4/3] overflow-hidden rounded-lg sm:aspect-[2/1] lg:absolute lg:inset-y-0 lg:left-0 lg:right-[6rem] lg:aspect-auto lg:rounded-[0.8rem]">
-            <Image src={data.image} alt={data.imageAlt} fill quality={85} sizes="(min-width: 1024px) 40vw, (min-width: 640px) 42rem, 92vw" className="object-cover" />
+        <div data-reveal className="order-2 flex flex-col gap-4 lg:order-1 lg:gap-[1.4rem]">
+          <div className="relative aspect-[4/3] overflow-hidden rounded-lg lg:aspect-auto lg:min-h-[30rem] lg:flex-1 lg:rounded-[0.8rem]">
+            <Image src={data.image} alt={data.imageAlt} fill quality={85} sizes="(min-width: 1024px) 45vw, (min-width: 640px) 42rem, 92vw" className="object-cover object-[50%_60%] lg:object-[50%_72%]" />
           </div>
 
-          <div className="relative mx-4 -mt-8 rounded-lg bg-[var(--color-graphite)] px-4 py-3.5 shadow-[0_2rem_3.6rem_-2rem_var(--color-shadow-strong)] sm:mx-8 sm:-mt-16 sm:p-6 lg:absolute lg:bottom-[1.8rem] lg:right-0 lg:mx-0 lg:mt-0 lg:w-[31rem] lg:rounded-[0.8rem] lg:p-[1.8rem]">
+          <div className="rounded-lg bg-[var(--color-graphite)] px-4 py-3.5 sm:p-6 lg:rounded-[0.8rem] lg:p-[1.8rem]">
             <h3 className="font-display text-[1.05rem] font-normal text-[var(--color-white)] sm:text-[1.2rem] lg:text-[1.75rem]">{data.infoTitle}</h3>
             <span aria-hidden="true" className="mt-1.5 block h-0.5 w-8 bg-[var(--color-brass-light)] sm:mt-2 sm:w-10 lg:mt-[0.6rem] lg:h-[0.125rem] lg:w-[3.2rem]" />
-            <ul className="mt-2.5 flex flex-col gap-2 sm:mt-3 sm:gap-2.5 lg:mt-[1rem] lg:gap-[0.85rem]">
+            <ul className="mt-2.5 grid gap-2 sm:mt-3 sm:grid-cols-2 sm:gap-x-4 sm:gap-y-2.5 lg:mt-[1rem] lg:gap-x-[1.4rem] lg:gap-y-[0.85rem]">
               {company.contactItems.map((item) => {
                 const content = (
                   <>
@@ -57,7 +56,7 @@ export const ContactSection = ({ data, company }: { data?: ContactData; company:
 
         <div className="order-1 min-w-0 lg:order-2">
           <SectionTitle data={data} align="left" className="[&_h2]:mt-2.5 [&_h2]:lg:mt-[1rem] [&_p]:mt-2.5 [&_p]:lg:mt-[0.8rem]" />
-          <div data-reveal className="mt-6 rounded-lg border border-[var(--color-border)] bg-[var(--color-bg-linen)] p-5 sm:p-8 lg:mt-[2rem] lg:rounded-[0.8rem] lg:border-[0.0625rem] lg:px-[3rem] lg:py-[2.6rem]">
+          <div data-reveal className="mt-6 rounded-lg border border-[var(--color-border)] bg-[var(--color-bg-linen)] p-5 sm:p-8 lg:mt-[2rem] lg:rounded-[0.8rem] lg:border-[0.0625rem] lg:px-[3rem] lg:py-[2.2rem]">
             <h3 className="font-display text-[1.2rem] font-normal text-[var(--color-ink)] lg:text-[1.75rem]">{data.form.title}</h3>
             <EnquiryForm data={data.form} />
           </div>

@@ -27,7 +27,7 @@ export const Logo = ({ company, tone = "dark", className = "" }: LogoProps) => (
       <span className={`font-display text-[1.3em] font-medium uppercase tracking-[0.16em] ${tone === "light" ? "text-[var(--color-white)]" : "text-[var(--color-ink)]"}`}>
         {company.logoText}
       </span>
-      <span className={`mt-[0.35em] font-sans text-[0.46em] font-semibold uppercase tracking-[0.3em] ${tone === "light" ? "text-[var(--color-brass)]" : "text-[var(--color-brass-deep)]"}`}>{company.logoSubtext}</span>
+      <span className={`mt-[0.35em] font-sans text-[0.46em] font-semibold uppercase tracking-[0.3em] ${tone === "light" ? "text-[var(--color-brass-light)]" : "text-[var(--color-brass-deep)]"}`}>{company.logoSubtext}</span>
     </span>
   </span>
 );

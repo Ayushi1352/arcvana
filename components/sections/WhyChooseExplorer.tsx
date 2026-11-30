@@ -6,20 +6,11 @@ import type { WhyChooseData } from "@/types/templates.types";
 import { Icon } from "@/components/ui/Icon";
 import { SectionTitle } from "@/components/ui/SectionHeading";
 import { buttonArrow, buttonClass, buttonSize } from "@/components/ui/buttonStyles";
-
-const pad = (n: number) => String(n).padStart(2, "0");
+import { prefersReducedMotion, subscribeReducedMotion } from "@/components/ui/reducedMotion";
+import { pad } from "@/components/ui/text";
 
 /** how long each reason stays open before the next one opens on its own */
 const STEP_MS = 5500;
-
-const REDUCED_MOTION = "(prefers-reduced-motion: reduce)";
-/** whether the visitor asked for reduced motion (kept up to date if they change it) */
-const subscribeMotion = (onChange: () => void) => {
-  const query = window.matchMedia(REDUCED_MOTION);
-  query.addEventListener("change", onChange);
-  return () => query.removeEventListener("change", onChange);
-};
-const getReducedMotion = () => window.matchMedia(REDUCED_MOTION).matches;
 
 /**
  * The house photo with the reasons as a list beside it. One reason is open at a time and its text slides open.
@@ -35,7 +26,7 @@ export const WhyChooseExplorer = ({ data }: { data: WhyChooseData }) => {
   const root = useRef<HTMLDivElement>(null);
   const baseId = useId();
   const [active, setActive] = useState(0);
-  const reducedMotion = useSyncExternalStore(subscribeMotion, getReducedMotion, () => false);
+  const reducedMotion = useSyncExternalStore(subscribeReducedMotion, prefersReducedMotion, () => false);
   const [chosen, setChosen] = useState(false);
   // plays on its own until a reason is chosen (never with reduced motion)
   const auto = !chosen && !reducedMotion;
@@ -73,8 +64,8 @@ export const WhyChooseExplorer = ({ data }: { data: WhyChooseData }) => {
           <Image src={data.image} alt={data.imageAlt} fill quality={85} sizes="(min-width: 1024px) 52vw, (min-width: 640px) 44rem, 92vw" className="object-cover" />
         </div>
 
-        <p className="absolute -bottom-6 left-4 flex items-center gap-3 rounded-lg bg-[var(--color-brass)] px-4 py-3 text-[var(--color-white)] shadow-[0_1.4rem_2.6rem_-1.4rem_rgba(143,111,66,0.7)] sm:left-6 lg:-bottom-[3rem] lg:left-[3rem] lg:gap-[1.2rem] lg:rounded-[0.8rem] lg:px-[2rem] lg:py-[1.4rem]">
-          <Icon name="TbShieldCheck" className="size-7 shrink-0 lg:size-[2.8rem]" strokeWidth={1.5} />
+        <p className="absolute -bottom-6 left-4 flex items-center gap-3 rounded-lg bg-[var(--color-brass)] px-4 py-3 text-[var(--color-white)] shadow-[0_1.4rem_2.6rem_-1.4rem_var(--color-shadow-brass-strong)] sm:left-6 lg:-bottom-[3rem] lg:left-[3rem] lg:gap-[1.2rem] lg:rounded-[0.8rem] lg:px-[2rem] lg:py-[1.4rem]">
+          <Icon name={data.badge.icon} className="size-7 shrink-0 lg:size-[2.8rem]" strokeWidth={1.5} />
           <span>
             <span className="block font-display text-[1.3rem] font-medium leading-none lg:text-[2.2rem]">{data.badge.value}</span>
             <span className="mt-0.5 block font-sans text-[0.75rem] font-semibold lg:mt-[0.3rem] lg:text-[1.1rem]">{data.badge.label}</span>

@@ -3,10 +3,8 @@
 import Image from "next/image";
 import { useState } from "react";
 import type { ProjectsData } from "@/types/templates.types";
-import { fill } from "@/components/ui/text";
+import { fill, pad } from "@/components/ui/text";
 import { ProjectCaption } from "@/components/sections/ProjectCaption";
-
-const pad = (n: number) => String(n).padStart(2, "0");
 
 /**
  * From 1024px up: the projects as one full-width row of tall panels, separated by thin gaps. The open panel (the first
@@ -37,9 +35,9 @@ export const ProjectsAccordion = ({ data }: { data: ProjectsData }) => {
             />
             <div
               aria-hidden="true"
-              className={`absolute inset-0 transition-[background-color] duration-700 ${open ? "bg-[rgba(45,40,36,0.05)]" : "bg-[rgba(45,40,36,0.45)] group-hover:bg-[rgba(45,40,36,0.3)]"}`}
+              className={`absolute inset-0 transition-[background-color] duration-700 ${open ? "bg-[var(--color-photo-tint-open)]" : "bg-[var(--color-photo-tint)] group-hover:bg-[var(--color-photo-tint-hover)]"}`}
             />
-            <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-[60%] bg-[linear-gradient(to_top,rgba(45,40,36,0.85),transparent)]" />
+            <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-[60%] bg-[linear-gradient(to_top,var(--color-photo-fade),transparent)]" />
 
             {/* the whole panel is the button; its name says which project it shows */}
             <button
@@ -66,7 +64,7 @@ export const ProjectsAccordion = ({ data }: { data: ProjectsData }) => {
               }`}
             >
               <ProjectCaption item={item} className="min-w-[30rem]" />
-              <span aria-hidden="true" className="font-display text-[5.4rem] font-light leading-none text-[rgba(255,255,255,0.35)]">
+              <span aria-hidden="true" className="font-display text-[5.4rem] font-light leading-none text-[var(--color-white-35)]">
                 {pad(index + 1)}
               </span>
             </div>

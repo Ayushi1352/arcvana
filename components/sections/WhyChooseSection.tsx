@@ -4,7 +4,7 @@ import { WhyChooseExplorer } from "@/components/sections/WhyChooseExplorer";
 
 /**
  * On white under a faint blueprint grid: the house photo and beside it the heading and the same reasons as a list that opens one reason at a time (WhyChooseExplorer), with the
- * "Book a Site Visit" button under it and an bronze "10 yrs warranty" card on the photo's bottom edge.
+ * "Book a Site Visit" button under it and a bronze "10 yrs warranty" card on the photo's bottom edge.
  */
 export const WhyChooseSection = ({ data }: { data?: WhyChooseData }) => {
   if (!data) return null;

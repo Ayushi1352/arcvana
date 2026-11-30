@@ -4,6 +4,7 @@ import { fill } from "@/components/ui/text";
 type FormSuccessProps = {
   name: string;
   title: string;
+  titleNoName: string;
   message: string;
   leaving: boolean;
   visibleFor: number;
@@ -13,9 +14,8 @@ type FormSuccessProps = {
 };
 
 /** Thank-you card shown after a (dummy) form submission; fades out on its own */
-export const FormSuccess = ({ name, title, message, leaving, visibleFor, onClose, closeLabel, className = "" }: FormSuccessProps) => {
-  // without a name the ", {name}" part is dropped: "Thank you, {name}!" → "Thank you!"
-  const heading = fill(name ? title : title.replace(", {name}", ""), { name });
+export const FormSuccess = ({ name, title, titleNoName, message, leaving, visibleFor, onClose, closeLabel, className = "" }: FormSuccessProps) => {
+  const heading = name ? fill(title, { name }) : titleNoName;
 
   return (
     <div

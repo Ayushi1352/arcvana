@@ -4,6 +4,7 @@ import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { TestimonialsData } from "@/types/templates.types";
 import { Icon } from "@/components/ui/Icon";
+import { prefersReducedMotion } from "@/components/ui/reducedMotion";
 import { sidePadding } from "@/components/ui/sectionSpace";
 import { fill } from "@/components/ui/text";
 
@@ -64,8 +65,7 @@ export const TestimonialsCarousel = ({ data }: { data: TestimonialsData }) => {
   }, [measure]);
 
   const goTo = (target: number) => {
-    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    track.current?.scrollTo({ left: Math.max(0, target) * step(), behavior: reduce ? "auto" : "smooth" });
+    track.current?.scrollTo({ left: Math.max(0, target) * step(), behavior: prefersReducedMotion() ? "auto" : "smooth" });
   };
 
   return (
@@ -82,7 +82,7 @@ export const TestimonialsCarousel = ({ data }: { data: TestimonialsData }) => {
             <figure className="flex w-full flex-col overflow-hidden rounded-lg bg-[var(--color-white)] shadow-[0_1.4rem_3rem_-2.4rem_var(--color-shadow-strong)] lg:rounded-[0.8rem]">
               <div className="relative aspect-[16/9.5] overflow-hidden lg:aspect-[16/7.8]">
                 <Image src={item.image} alt={item.imageAlt} fill quality={80} sizes="(min-width: 1024px) 30vw, (min-width: 768px) 46vw, 86vw" className="object-cover" />
-                <span className="absolute bottom-3 left-3 rounded bg-[rgba(45,40,36,0.78)] px-2.5 py-1 font-sans text-[0.75rem] font-medium text-[var(--color-white)] backdrop-blur-sm lg:bottom-[1.2rem] lg:left-[1.2rem] lg:rounded-[0.3rem] lg:px-[1rem] lg:py-[0.45rem] lg:text-[1.05rem]">
+                <span className="absolute bottom-3 left-3 rounded bg-[var(--color-photo-label)] px-2.5 py-1 font-sans text-[0.75rem] font-medium text-[var(--color-white)] backdrop-blur-sm lg:bottom-[1.2rem] lg:left-[1.2rem] lg:rounded-[0.3rem] lg:px-[1rem] lg:py-[0.45rem] lg:text-[1.05rem]">
                   {item.project}
                 </span>
               </div>

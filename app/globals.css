@@ -22,12 +22,13 @@
   /* Text */
   --color-text: #5d554e;
   --color-text-soft: #6d655d;
-  --color-text-muted: #948a80;
+  --color-text-muted: #756b62;
   --color-white: #ffffff;
+  --color-white-88: rgba(255, 255, 255, 0.88);
   --color-white-85: rgba(255, 255, 255, 0.85);
   --color-white-70: rgba(255, 255, 255, 0.7);
+  --color-white-35: rgba(255, 255, 255, 0.35);
   --color-white-20: rgba(255, 255, 255, 0.2);
-  --color-white-12: rgba(255, 255, 255, 0.12);
 
   /* Backgrounds and borders */
   --color-bg-main: #ffffff;
@@ -41,6 +42,24 @@
   /* Shadows and overlays */
   --color-shadow-strong: rgba(61, 54, 48, 0.22);
   --color-overlay: rgba(45, 40, 36, 0.5);
+
+  /* the glow under the bronze buttons, and the stronger one under the warranty badge */
+  --color-shadow-brass: rgba(143, 111, 66, 0.55);
+  --color-shadow-brass-strong: rgba(143, 111, 66, 0.7);
+  /* the bronze ring around a form field in focus */
+  --color-brass-ring: rgba(143, 111, 66, 0.22);
+  /* the thin bronze line above the footer's copyright */
+  --color-brass-line: rgba(143, 111, 66, 0.28);
+  /* the dark fade at the bottom of the project photos, under the captions (the second pair: phones and tablets) */
+  --color-photo-fade: rgba(45, 40, 36, 0.85);
+  --color-photo-fade-strong: rgba(45, 40, 36, 0.88);
+  --color-photo-fade-soft: rgba(45, 40, 36, 0.1);
+  /* the shade over a whole project photo: a narrow panel, the same on hover, and the open panel */
+  --color-photo-tint: rgba(45, 40, 36, 0.45);
+  --color-photo-tint-hover: rgba(45, 40, 36, 0.3);
+  --color-photo-tint-open: rgba(45, 40, 36, 0.05);
+  /* the dark label with the project's name on the review photos */
+  --color-photo-label: rgba(45, 40, 36, 0.78);
 }
 
 /* Why Us: the active reason's line fills from left to right while it waits for the next one */

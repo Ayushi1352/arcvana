@@ -4,9 +4,6 @@
  */
 export const sectionSpace = "py-16 sm:py-20 lg:py-[4rem]";
 
-/** The same space above the footer's content, so the gap above the footer matches the gap between sections */
-export const sectionSpaceTop = "pt-16 sm:pt-20 lg:pt-[4rem]";
-
 /** The same space below the hero's content, so Hero → About matches the gap between all other sections */
 export const sectionSpaceBottom = "pb-16 sm:pb-20 lg:pb-[4rem]";
 

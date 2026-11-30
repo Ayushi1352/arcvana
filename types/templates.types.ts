@@ -63,7 +63,8 @@ export interface CompanyData {
 export interface FooterLinkGroup {
   id: string;
   title: string;
-  links: LinkItem[];
+  /** ids of the header menu links shown in this column, in this order */
+  linkIds: string[];
 }
 
 export interface FooterData {
@@ -72,6 +73,8 @@ export interface FooterData {
   about: string;
   linkGroups: FooterLinkGroup[];
   contactTitle: string;
+  /** which of the company contact details the footer shows, in this order (the studio hours are left out) */
+  contactIds: string[];
   copyrightText: string;
   /** Fills "{poweredBy}" in the copyright line as a link */
   poweredBy: Omit<LinkItem, "id">;
@@ -88,7 +91,7 @@ export interface HeaderData {
   closeMenuLabel: string;
 }
 
-/** A section title: the words in espresso, the highlighted words in clay on their own line, and any words after them */
+/** A section title: the words in charcoal, the highlighted words in bronze on their own line, and any words after them */
 export interface SplitTitle {
   titleTop: string;
   titleAccent: string;
@@ -96,7 +99,6 @@ export interface SplitTitle {
 }
 
 export interface StatItem {
-  id: string;
   value: string;
   label: string;
 }
@@ -109,8 +111,6 @@ export interface HeroData extends SplitTitle {
   secondaryButton: ButtonData;
   image: string;
   imageAlt: string;
-  /** the four numbers in the white bar along the bottom */
-  stats: StatItem[];
 }
 
 export interface FeatureItem {
@@ -124,9 +124,9 @@ export interface AboutData extends SplitTitle {
   id: string;
   label: string;
   description: string;
-  /** "Who we are" and "Our approach" */
+  /** "Who We Are" and "Our Goal" */
   pillars: FeatureItem[];
-  /** the amber badge on the photo ("12+ / Years of design & build") */
+  /** the bronze badge on the photo ("12+ / Years of design & build") */
   experience: StatItem;
   image: string;
   imageAlt: string;
@@ -171,7 +171,7 @@ export interface WhyChooseData extends SplitTitle {
   items: FeatureItem[];
   image: string;
   imageAlt: string;
-  badge: StatItem;
+  badge: StatItem & { icon: string };
   button: ButtonData;
 }
 
@@ -201,6 +201,8 @@ export interface TestimonialsData extends SplitTitle {
 
 export interface FormField {
   placeholder: string;
+  /** icon on the left of the field */
+  icon: string;
 }
 
 export interface EnquiryFormData {
@@ -215,7 +217,10 @@ export interface EnquiryFormData {
   button: string;
   sending: string;
   note: string;
+  /** "{name}" is the visitor's first name */
   successTitle: string;
+  /** the same title when the visitor gave no name */
+  successTitleNoName: string;
   success: string;
   closeLabel: string;
 }
@@ -226,7 +231,7 @@ export interface ContactData extends SplitTitle {
   description: string;
   image: string;
   imageAlt: string;
-  /** title of the espresso card with the studio's details */
+  /** title of the charcoal card with the studio's details */
   infoTitle: string;
   form: EnquiryFormData;
 }
