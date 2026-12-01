@@ -23,30 +23,44 @@
           "id": "address",
           "icon": "TbMapPin",
           "title": "Our Studio",
-          "value": "123 Main Street,\nNew York, NY 10001",
+          "lines": [
+            "123 Main Street,",
+            "New York, NY 10001"
+          ],
           "url": "https://www.google.com/maps/search/?api=1&query=123+Main+Street+New+York+NY+10001"
         },
         {
           "id": "phone",
           "icon": "TbPhone",
           "title": "Call Us",
-          "value": "+1 0000000000",
+          "lines": [
+            "+1 0000000000"
+          ],
           "url": "tel:+10000000000"
         },
         {
           "id": "email",
           "icon": "TbMail",
           "title": "Email Us",
-          "value": "info@xyz.com",
+          "lines": [
+            "info@xyz.com"
+          ],
           "url": "mailto:info@xyz.com"
         },
         {
           "id": "hours",
           "icon": "TbClock",
           "title": "Studio Hours",
-          "value": "Mon – Sat, 10:00 AM – 7:00 PM"
+          "lines": [
+            "Mon – Sat, 10:00 AM – 7:00 PM"
+          ]
         }
-      ],
+      ]
+    },
+    "Footer": {
+      "logoUrl": "#home",
+      "homeLabel": "Arcvana Studio — back to top",
+      "description": "An architecture and interiors studio that designs, builds and furnishes calm, lasting spaces for the way people really live and work.",
       "socialLabel": "Follow Arcvana",
       "socialLinks": [
         {
@@ -73,12 +87,7 @@
           "label": "YouTube",
           "url": "https://www.youtube.com/"
         }
-      ]
-    },
-    "Footer": {
-      "logoUrl": "#home",
-      "homeLabel": "Arcvana Studio — back to top",
-      "about": "An architecture and interiors studio that designs, builds and furnishes calm, lasting spaces for the way people really live and work.",
+      ],
       "linkGroups": [
         {
           "id": "quick-links",
@@ -152,10 +161,8 @@
                   "url": "#testimonials"
                 }
               ],
-              "button": {
-                "text": "Contact Us",
-                "url": "#contact"
-              },
+              "buttonText": "Contact Us",
+              "buttonUrl": "#contact",
               "mainNavLabel": "Main",
               "mobileNavLabel": "Mobile",
               "openMenuLabel": "Open menu",
@@ -224,10 +231,8 @@
               "titleTop": "Design, build, furnish —",
               "titleAccent": "one studio, start to finish",
               "description": "Pick a single service or hand us the whole journey. Every project gets one lead designer, one site manager and one clear timeline.",
-              "button": {
-                "text": "Discuss Your Project",
-                "url": "#contact"
-              },
+              "buttonText": "Discuss Your Project",
+              "buttonUrl": "#contact",
               "items": [
                 {
                   "id": "architecture",
@@ -324,9 +329,9 @@
             }
           }
         },
-        "WhyChoose": {
+        "Why": {
           "variants": {
-            "ConstructionWhyChoose1": {
+            "ConstructionWhy1": {
               "id": "why-us",
               "label": "Why Choose Us",
               "titleTop": "Quality you can see,",
@@ -365,10 +370,8 @@
                 "value": "10 yrs",
                 "label": "Structural warranty"
               },
-              "button": {
-                "text": "Book a Site Visit",
-                "url": "#contact"
-              }
+              "buttonText": "Book a Site Visit",
+              "buttonUrl": "#contact"
             }
           }
         },
@@ -381,9 +384,9 @@
               "titleAccent": "clients say",
               "description": "Real words from homeowners and businesses who trusted us with their spaces.",
               "ratingLabel": "{stars} out of 5 stars",
-              "prevLabel": "Previous reviews",
+              "previousLabel": "Previous reviews",
               "nextLabel": "Next reviews",
-              "dotLabel": "Show review {n}",
+              "showLabel": "Show review {n}",
               "items": [
                 {
                   "id": "aditi",
@@ -449,46 +452,54 @@
               "description": "Tell us about your space. We reply within one working day.",
               "image": "/images/contact-beige-living.webp",
               "imageAlt": "A tall, airy living room in soft beige with an orange armchair, plants and a woven rug",
-              "infoTitle": "Visit or reach us",
+              "info": {
+                "title": "Visit or reach us"
+              },
               "form": {
-                "title": "Send us a message",
-                "fields": {
-                  "name": {
-                    "placeholder": "Name *",
-                    "icon": "TbUser"
-                  },
-                  "email": {
-                    "placeholder": "Email *",
-                    "icon": "TbMail"
-                  },
-                  "phone": {
-                    "placeholder": "Phone *",
-                    "icon": "TbPhone"
-                  },
-                  "service": {
-                    "placeholder": "Service *",
-                    "icon": "TbLayoutGrid"
-                  },
-                  "message": {
-                    "placeholder": "Your project (optional)",
-                    "icon": "TbMessage2"
-                  }
-                },
-                "serviceOptions": [
-                  "Architecture",
-                  "Interior Design",
-                  "Space Planning",
-                  "Construction",
-                  "Not sure yet"
-                ],
-                "button": "Send Message",
-                "sending": "Sending...",
-                "note": "No spam, ever.",
-                "successTitle": "Thank you, {name}!",
-                "successTitleNoName": "Thank you!",
-                "success": "Your message has reached our studio. A designer will be in touch soon.",
-                "closeLabel": "Close message"
+                "title": "Send us a message"
               }
+            }
+          }
+        },
+        "EnquiryForm": {
+          "variants": {
+            "ConstructionEnquiryForm1": {
+              "fields": {
+                "name": {
+                  "placeholder": "Name *",
+                  "icon": "TbUser"
+                },
+                "email": {
+                  "placeholder": "Email *",
+                  "icon": "TbMail"
+                },
+                "phone": {
+                  "placeholder": "Phone *",
+                  "icon": "TbPhone"
+                },
+                "service": {
+                  "placeholder": "Service *",
+                  "icon": "TbLayoutGrid"
+                },
+                "message": {
+                  "placeholder": "Your project (optional)",
+                  "icon": "TbMessage2"
+                }
+              },
+              "serviceOptions": [
+                "Architecture",
+                "Interior Design",
+                "Space Planning",
+                "Construction",
+                "Not sure yet"
+              ],
+              "button": "Send Message",
+              "sending": "Sending...",
+              "note": "No spam, ever.",
+              "successTitle": "Thank you, {name}!",
+              "successTitleNoName": "Thank you!",
+              "success": "Your message has reached our studio. A designer will be in touch soon.",
+              "closeLabel": "Close message"
             }
           }
         }
@@ -519,8 +530,8 @@
                   "component": "ConstructionProjects1"
                 },
                 {
-                  "key": "WhyChoose",
-                  "component": "ConstructionWhyChoose1"
+                  "key": "Why",
+                  "component": "ConstructionWhy1"
                 },
                 {
                   "key": "Testimonials",

@@ -28,7 +28,7 @@ export interface ContactItem {
   id: string;
   icon: string;
   title: string;
-  value: string;
+  lines: string[];
   url?: string;
 }
 
@@ -47,8 +47,6 @@ export interface CompanyData {
   logoMarkWidth: number;
   logoMarkHeight: number;
   contactItems: ContactItem[];
-  socialLinks: SocialLink[];
-  socialLabel: string;
 }
 
 export interface FooterLinkGroup {
@@ -60,7 +58,9 @@ export interface FooterLinkGroup {
 export interface FooterData {
   logoUrl: string;
   homeLabel: string;
-  about: string;
+  description: string;
+  socialLabel: string;
+  socialLinks: SocialLink[];
   linkGroups: FooterLinkGroup[];
   contactTitle: string;
   contactIds: string[];
@@ -75,7 +75,8 @@ export interface HeaderData {
   logoUrl: string;
   homeLabel: string;
   navLinks: LinkItem[];
-  button: ButtonData;
+  buttonText: string;
+  buttonUrl: string;
   mainNavLabel: string;
   mobileNavLabel: string;
   openMenuLabel: string;
@@ -128,7 +129,8 @@ export interface ServicesData {
   titleTop: string;
   titleAccent: string;
   description: string;
-  button: ButtonData;
+  buttonText: string;
+  buttonUrl: string;
   items: ServiceItem[];
 }
 
@@ -152,7 +154,7 @@ export interface ProjectsData {
   items: ProjectItem[];
 }
 
-export interface WhyChooseData {
+export interface WhyData {
   id: string;
   label: string;
   titleTop: string;
@@ -166,7 +168,8 @@ export interface WhyChooseData {
     value: string;
     label: string;
   };
-  button: ButtonData;
+  buttonText: string;
+  buttonUrl: string;
 }
 
 export interface TestimonialItem {
@@ -187,9 +190,9 @@ export interface TestimonialsData {
   titleAccent: string;
   description: string;
   ratingLabel: string;
-  prevLabel: string;
+  previousLabel: string;
   nextLabel: string;
-  dotLabel: string;
+  showLabel: string;
   items: TestimonialItem[];
 }
 
@@ -199,7 +202,6 @@ export interface FormField {
 }
 
 export interface EnquiryFormData {
-  title: string;
   fields: {
     name: FormField;
     email: FormField;
@@ -225,8 +227,12 @@ export interface ContactData {
   description: string;
   image: string;
   imageAlt: string;
-  infoTitle: string;
-  form: EnquiryFormData;
+  info: {
+    title: string;
+  };
+  form: {
+    title: string;
+  };
 }
 
 interface Variants<T> {
@@ -253,9 +259,10 @@ export interface ArcvanaTemplateData {
         About?: Variants<AboutData>;
         Services?: Variants<ServicesData>;
         Projects?: Variants<ProjectsData>;
-        WhyChoose?: Variants<WhyChooseData>;
+        Why?: Variants<WhyData>;
         Testimonials?: Variants<TestimonialsData>;
         Contact?: Variants<ContactData>;
+        EnquiryForm?: Variants<EnquiryFormData>;
       };
       templateComponents: {
         [template: string]: {

@@ -21,8 +21,8 @@ export const ServicesSection = ({ data }: { data?: ServicesData }) => {
         <SectionTitle data={data} align="left" hideDescription />
         <div data-reveal className="lg:max-w-[46rem] lg:pb-[0.6rem]">
           <p className="font-sans text-base leading-[1.7] text-[var(--color-text-soft)] sm:text-[1.05rem] lg:text-[1.4rem] lg:leading-[2.3rem]">{data.description}</p>
-          <a href={data.button.url} className={`${buttonClass} ${buttonSize} mt-5 lg:mt-[2rem]`}>
-            {data.button.text}
+          <a href={data.buttonUrl} className={`${buttonClass} ${buttonSize} mt-5 lg:mt-[2rem]`}>
+            {data.buttonText}
             <Icon name="TbArrowRight" className={`${buttonArrow} size-5 lg:size-[1.5rem]`} strokeWidth={2} />
           </a>
         </div>

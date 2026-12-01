@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useId, useRef, useState, useSyncExternalStore } from "react";
-import type { WhyChooseData } from "@/types/templates.types";
+import type { WhyData } from "@/types/templates.types";
 import { Icon } from "@/components/ui/Icon";
 import { SectionTitle } from "@/components/ui/SectionHeading";
 import { buttonArrow, buttonClass, buttonSize } from "@/components/ui/buttonStyles";
@@ -22,7 +22,7 @@ const STEP_MS = 5500;
  * the bottom of the photo.
  * Phones and tablets: the heading, the photo, then the list.
  */
-export const WhyChooseExplorer = ({ data }: { data: WhyChooseData }) => {
+export const WhyExplorer = ({ data }: { data: WhyData }) => {
   const root = useRef<HTMLDivElement>(null);
   const baseId = useId();
   const [active, setActive] = useState(0);
@@ -143,8 +143,8 @@ export const WhyChooseExplorer = ({ data }: { data: WhyChooseData }) => {
           })}
         </ul>
 
-        <a href={data.button.url} className={`${buttonClass} ${buttonSize} mt-8 lg:mt-[2.6rem]`}>
-          {data.button.text}
+        <a href={data.buttonUrl} className={`${buttonClass} ${buttonSize} mt-8 lg:mt-[2.6rem]`}>
+          {data.buttonText}
           <Icon name="TbArrowRight" className={`${buttonArrow} size-5 lg:size-[1.5rem]`} strokeWidth={2} />
         </a>
       </div>

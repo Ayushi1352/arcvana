@@ -112,7 +112,7 @@ export const TestimonialsCarousel = ({ data }: { data: TestimonialsData }) => {
       </ul>
 
       <div className="mt-3 flex items-center justify-center gap-5 lg:mt-[0.8rem] lg:gap-[2rem]">
-        <button type="button" onClick={() => goTo(index - 1)} disabled={index === 0} aria-label={data.prevLabel} className={arrowClass}>
+        <button type="button" onClick={() => goTo(index - 1)} disabled={index === 0} aria-label={data.previousLabel} className={arrowClass}>
           <Icon name="TbArrowLeft" className="size-5 lg:size-[1.6rem]" strokeWidth={1.8} />
         </button>
         <div className="flex items-center gap-2 lg:gap-[0.7rem]">
@@ -121,7 +121,7 @@ export const TestimonialsCarousel = ({ data }: { data: TestimonialsData }) => {
               key={n}
               type="button"
               onClick={() => goTo(n)}
-              aria-label={fill(data.dotLabel, { n: n + 1 })}
+              aria-label={fill(data.showLabel, { n: n + 1 })}
               aria-current={n === index ? "true" : undefined}
               className={`h-2 rounded-full transition-[width,background-color] duration-300 lg:h-[0.6rem] ${
                 n === index ? "w-7 bg-[var(--color-brass)] lg:w-[2.6rem]" : "w-2 bg-[var(--color-border-strong)] hover:bg-[var(--color-brass-light)] lg:w-[0.6rem]"

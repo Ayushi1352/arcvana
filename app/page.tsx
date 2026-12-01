@@ -4,7 +4,7 @@ import { HeroSection } from "@/components/sections/HeroSection";
 import { AboutSection } from "@/components/sections/AboutSection";
 import { ServicesSection } from "@/components/sections/ServicesSection";
 import { ProjectsSection } from "@/components/sections/ProjectsSection";
-import { WhyChooseSection } from "@/components/sections/WhyChooseSection";
+import { WhySection } from "@/components/sections/WhySection";
 import { TestimonialsSection } from "@/components/sections/TestimonialsSection";
 import { ContactSection } from "@/components/sections/ContactSection";
 
@@ -23,9 +23,13 @@ export default function Home() {
       <AboutSection data={sectionData.About?.variants?.ConstructionAbout1} />
       <ServicesSection data={sectionData.Services?.variants?.ConstructionServices1} />
       <ProjectsSection data={sectionData.Projects?.variants?.ConstructionProjects1} />
-      <WhyChooseSection data={sectionData.WhyChoose?.variants?.ConstructionWhyChoose1} />
+      <WhySection data={sectionData.Why?.variants?.ConstructionWhy1} />
       <TestimonialsSection data={sectionData.Testimonials?.variants?.ConstructionTestimonials1} />
-      <ContactSection data={sectionData.Contact?.variants?.ConstructionContact1} company={commonData.company} />
+      <ContactSection
+        data={sectionData.Contact?.variants?.ConstructionContact1}
+        form={sectionData.EnquiryForm?.variants?.ConstructionEnquiryForm1}
+        company={commonData.company}
+      />
     </main>
   );
 }

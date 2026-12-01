@@ -1,5 +1,5 @@
 import Image from "next/image";
-import type { CompanyData, ContactData } from "@/types/templates.types";
+import type { CompanyData, ContactData, EnquiryFormData } from "@/types/templates.types";
 import { SectionTitle } from "@/components/ui/SectionHeading";
 import { scrollMargin, sectionSpace, sidePadding } from "@/components/ui/sectionSpace";
 import { Icon } from "@/components/ui/Icon";
@@ -11,7 +11,7 @@ import { EnquiryForm } from "@/components/sections/EnquiryForm";
  * e-mail and hours (bronze icons in outlined squares) two by two. On the right the label, title and text, then the message
  * form. Phones and tablets: the heading and form first, then the photo and the card.
  */
-export const ContactSection = ({ data, company }: { data?: ContactData; company: CompanyData }) => {
+export const ContactSection = ({ data, form, company }: { data?: ContactData; form?: EnquiryFormData; company: CompanyData }) => {
   if (!data) return null;
 
   return (
@@ -23,7 +23,7 @@ export const ContactSection = ({ data, company }: { data?: ContactData; company:
           </div>
 
           <div className="rounded-lg bg-[var(--color-graphite)] px-4 py-3.5 sm:p-6 lg:rounded-[0.8rem] lg:p-[1.8rem]">
-            <h3 className="font-display text-[1.05rem] font-normal text-[var(--color-white)] sm:text-[1.2rem] lg:text-[1.75rem]">{data.infoTitle}</h3>
+            <h3 className="font-display text-[1.05rem] font-normal text-[var(--color-white)] sm:text-[1.2rem] lg:text-[1.75rem]">{data.info.title}</h3>
             <span aria-hidden="true" className="mt-1.5 block h-0.5 w-8 bg-[var(--color-brass-light)] sm:mt-2 sm:w-10 lg:mt-[0.6rem] lg:h-[0.125rem] lg:w-[3.2rem]" />
             <ul className="mt-2.5 grid gap-2 sm:mt-3 sm:grid-cols-2 sm:gap-x-4 sm:gap-y-2.5 lg:mt-[1rem] lg:gap-x-[1.4rem] lg:gap-y-[0.85rem]">
               {company.contactItems.map((item) => {
@@ -34,7 +34,7 @@ export const ContactSection = ({ data, company }: { data?: ContactData; company:
                     </span>
                     <span className="min-w-0">
                       <span className="block font-sans text-[0.62rem] font-medium uppercase tracking-[0.14em] sm:text-[0.72rem] text-[var(--color-white-70)] lg:text-[0.92rem]">{item.title}</span>
-                      <span className="block whitespace-pre-line font-sans text-[0.82rem] leading-snug text-[var(--color-white)] sm:mt-0.5 sm:text-[0.9rem] sm:leading-normal lg:mt-[0.2rem] lg:text-[1.18rem] lg:leading-[1.65rem]">{item.value}</span>
+                      <span className="block whitespace-pre-line font-sans text-[0.82rem] leading-snug text-[var(--color-white)] sm:mt-0.5 sm:text-[0.9rem] sm:leading-normal lg:mt-[0.2rem] lg:text-[1.18rem] lg:leading-[1.65rem]">{item.lines.join("\n")}</span>
                     </span>
                   </>
                 );
@@ -58,7 +58,7 @@ export const ContactSection = ({ data, company }: { data?: ContactData; company:
           <SectionTitle data={data} align="left" className="[&_h2]:mt-2.5 [&_h2]:lg:mt-[1rem] [&_p]:mt-2.5 [&_p]:lg:mt-[0.8rem]" />
           <div data-reveal className="mt-6 rounded-lg border border-[var(--color-border)] bg-[var(--color-bg-linen)] p-5 sm:p-8 lg:mt-[2rem] lg:rounded-[0.8rem] lg:border-[0.0625rem] lg:px-[3rem] lg:py-[2.2rem]">
             <h3 className="font-display text-[1.2rem] font-normal text-[var(--color-ink)] lg:text-[1.75rem]">{data.form.title}</h3>
-            <EnquiryForm data={data.form} />
+            {form && <EnquiryForm data={form} />}
           </div>
         </div>
       </div>

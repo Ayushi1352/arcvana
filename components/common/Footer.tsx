@@ -39,9 +39,9 @@ export const Footer = async ({ data, company, links = [] }: { data?: FooterData;
           <a href={data.logoUrl} aria-label={data.homeLabel} className="inline-block transition-opacity hover:opacity-85">
             <Logo company={company} tone="light" className="text-[1.05rem] lg:text-[1.75rem]" />
           </a>
-          <p className="mt-4 max-w-[24rem] font-sans text-[0.95rem] leading-[1.7] text-[var(--color-white-70)] lg:mt-[1.4rem] lg:max-w-[34rem] lg:text-[1.3rem] lg:leading-[2rem]">{data.about}</p>
-          <ul aria-label={company.socialLabel} className="mt-4 flex gap-3 lg:mt-[1.6rem] lg:gap-[0.9rem]">
-            {company.socialLinks.map((link) => (
+          <p className="mt-4 max-w-[24rem] font-sans text-[0.95rem] leading-[1.7] text-[var(--color-white-70)] lg:mt-[1.4rem] lg:max-w-[34rem] lg:text-[1.3rem] lg:leading-[2rem]">{data.description}</p>
+          <ul aria-label={data.socialLabel} className="mt-4 flex gap-3 lg:mt-[1.6rem] lg:gap-[0.9rem]">
+            {data.socialLinks.map((link) => (
               <li key={link.id}>
                 <a
                   href={link.url}
@@ -76,16 +76,17 @@ export const Footer = async ({ data, company, links = [] }: { data?: FooterData;
           <h2 className={heading}>{data.contactTitle}</h2>
           <ul className="mt-3 flex flex-col gap-2.5 lg:mt-[1.3rem] lg:gap-[0.9rem]">
             {contactItems.map((item) => {
+              const value = item.lines.join("\n");
               const content = (
                 <>
                   <Icon name={item.icon} className="mt-0.5 size-5 shrink-0 text-[var(--color-brass-light)] lg:mt-[0.15rem] lg:size-[1.6rem]" strokeWidth={1.7} />
-                  <span className="whitespace-pre-line">{item.value}</span>
+                  <span className="whitespace-pre-line">{value}</span>
                 </>
               );
               return (
                 <li key={item.id}>
                   {item.url ? (
-                    <a href={item.url} {...external(item.url)} aria-label={`${item.title}: ${item.value}`} className={`flex items-start gap-3 lg:gap-[1rem] ${linkClass}`}>
+                    <a href={item.url} {...external(item.url)} aria-label={`${item.title}: ${value}`} className={`flex items-start gap-3 lg:gap-[1rem] ${linkClass}`}>
                       {content}
                     </a>
                   ) : (
