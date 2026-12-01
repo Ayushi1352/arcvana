@@ -54,7 +54,7 @@ export const EnquiryForm = ({ data }: { data: EnquiryFormData }) => {
           <option value="" disabled>
             {fields.service.placeholder}
           </option>
-          {fields.service.options.map((option) => (
+          {data.serviceOptions.map((option) => (
             <option key={option} value={option}>
               {option}
             </option>

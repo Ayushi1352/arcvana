@@ -1,5 +1,3 @@
-import type { SplitTitle } from "@/types/templates.types";
-
 /*
   Sizes from 1024px up are set on a 1920px canvas: 1 canvas pixel = 0.0625rem
   (the root font is 100vw / 120 there, at most 16px, so 1920px, 1440px and 1024px screens show the same layout,
@@ -43,7 +41,7 @@ export const Eyebrow = ({ label, tone = "dark", centered = false, className = ""
  * and any closing words after them on the next line. The highlight is bronze on light backgrounds and light bronze
  * on dark ones (`tone="light"`).
  */
-export const TitleWords = ({ data, tone = "dark", inline = false }: { data: SplitTitle; tone?: "light" | "dark"; inline?: boolean }) => {
+export const TitleWords = ({ data, tone = "dark", inline = false }: { data: { titleTop: string; titleAccent: string; titleEnd?: string }; tone?: "light" | "dark"; inline?: boolean }) => {
   const part = inline ? "inline" : "block";
   const gap = inline ? " " : null;
   return (
@@ -62,7 +60,7 @@ export const TitleWords = ({ data, tone = "dark", inline = false }: { data: Spli
 };
 
 type SectionTitleProps = {
-  data: SplitTitle & { label: string; description?: string };
+  data: { label: string; titleTop: string; titleAccent: string; description: string };
   align?: "center" | "left";
   tone?: "light" | "dark";
   /** leave the intro text out (when the section places it elsewhere) */
@@ -83,7 +81,7 @@ export const SectionTitle = ({ data, align = "center", tone = "dark", hideDescri
       >
         <TitleWords data={data} tone={tone} inline={inline} />
       </h2>
-      {!hideDescription && data.description && (
+      {!hideDescription && (
         <p
           className={`mt-4 font-sans ${introSize} lg:mt-[1.4rem] ${center ? "mx-auto max-w-[40rem] lg:max-w-[62rem]" : "max-w-[40rem] lg:max-w-[56rem]"} ${
             tone === "light" ? "text-[var(--color-white-70)]" : "text-[var(--color-text-soft)]"

@@ -22,18 +22,13 @@ export interface LinkItem {
 export interface ButtonData {
   text: string;
   url: string;
-  /** icon before the text (an icon name from components/ui/Icon.tsx) */
-  icon?: string;
 }
 
-/** A phone number, e-mail, address or studio hours (shared by the contact section and the footer) */
 export interface ContactItem {
   id: string;
   icon: string;
   title: string;
-  /** "\n" starts a new line */
   value: string;
-  /** without a url the detail is shown as plain text (studio hours) */
   url?: string;
 }
 
@@ -45,25 +40,20 @@ export interface SocialLink {
 }
 
 export interface CompanyData {
-  /** the logo's word ("ARCVANA") and the small spaced line under it ("ARCHITECTURE & INTERIORS") */
   logoText: string;
   logoSubtext: string;
-  /** the arch mark beside the words: for light backgrounds, and a light version for the dark footer */
   logoMark: string;
   logoMarkLight: string;
   logoMarkWidth: number;
   logoMarkHeight: number;
-  /** the studio's phone, e-mail, address and hours, written once for the whole site */
   contactItems: ContactItem[];
   socialLinks: SocialLink[];
-  /** label of the list of social links ("Follow Arcvana") */
   socialLabel: string;
 }
 
 export interface FooterLinkGroup {
   id: string;
   title: string;
-  /** ids of the header menu links shown in this column, in this order */
   linkIds: string[];
 }
 
@@ -73,11 +63,12 @@ export interface FooterData {
   about: string;
   linkGroups: FooterLinkGroup[];
   contactTitle: string;
-  /** which of the company contact details the footer shows, in this order (the studio hours are left out) */
   contactIds: string[];
   copyrightText: string;
-  /** Fills "{poweredBy}" in the copyright line as a link */
-  poweredBy: Omit<LinkItem, "id">;
+  poweredBy: {
+    label: string;
+    url: string;
+  };
 }
 
 export interface HeaderData {
@@ -91,21 +82,12 @@ export interface HeaderData {
   closeMenuLabel: string;
 }
 
-/** A section title: the words in charcoal, the highlighted words in bronze on their own line, and any words after them */
-export interface SplitTitle {
-  titleTop: string;
-  titleAccent: string;
-  titleEnd?: string;
-}
-
-export interface StatItem {
-  value: string;
-  label: string;
-}
-
-export interface HeroData extends SplitTitle {
+export interface HeroData {
   id: string;
   label: string;
+  titleTop: string;
+  titleAccent: string;
+  titleEnd: string;
   description: string;
   primaryButton: ButtonData;
   secondaryButton: ButtonData;
@@ -120,14 +102,17 @@ export interface FeatureItem {
   text: string;
 }
 
-export interface AboutData extends SplitTitle {
+export interface AboutData {
   id: string;
   label: string;
+  titleTop: string;
+  titleAccent: string;
   description: string;
-  /** "Who We Are" and "Our Goal" */
   pillars: FeatureItem[];
-  /** the bronze badge on the photo ("12+ / Years of design & build") */
-  experience: StatItem;
+  badge: {
+    value: string;
+    label: string;
+  };
   image: string;
   imageAlt: string;
 }
@@ -137,9 +122,11 @@ export interface ServiceItem extends FeatureItem {
   imageAlt: string;
 }
 
-export interface ServicesData extends SplitTitle {
+export interface ServicesData {
   id: string;
   label: string;
+  titleTop: string;
+  titleAccent: string;
   description: string;
   button: ButtonData;
   items: ServiceItem[];
@@ -155,23 +142,30 @@ export interface ProjectItem {
   imageAlt: string;
 }
 
-export interface ProjectsData extends SplitTitle {
+export interface ProjectsData {
   id: string;
   label: string;
+  titleTop: string;
+  titleAccent: string;
   description: string;
-  /** "Show project {n}" for the narrow panels from 1024px up */
   showLabel: string;
   items: ProjectItem[];
 }
 
-export interface WhyChooseData extends SplitTitle {
+export interface WhyChooseData {
   id: string;
   label: string;
+  titleTop: string;
+  titleAccent: string;
   description: string;
   items: FeatureItem[];
   image: string;
   imageAlt: string;
-  badge: StatItem & { icon: string };
+  badge: {
+    icon: string;
+    value: string;
+    label: string;
+  };
   button: ButtonData;
 }
 
@@ -186,22 +180,21 @@ export interface TestimonialItem {
   imageAlt: string;
 }
 
-export interface TestimonialsData extends SplitTitle {
+export interface TestimonialsData {
   id: string;
   label: string;
+  titleTop: string;
+  titleAccent: string;
   description: string;
-  /** "{stars} out of 5 stars" */
   ratingLabel: string;
   prevLabel: string;
   nextLabel: string;
-  /** "Show review {n}" */
   dotLabel: string;
   items: TestimonialItem[];
 }
 
 export interface FormField {
   placeholder: string;
-  /** icon on the left of the field */
   icon: string;
 }
 
@@ -211,27 +204,27 @@ export interface EnquiryFormData {
     name: FormField;
     email: FormField;
     phone: FormField;
-    service: FormField & { options: string[] };
+    service: FormField;
     message: FormField;
   };
+  serviceOptions: string[];
   button: string;
   sending: string;
   note: string;
-  /** "{name}" is the visitor's first name */
   successTitle: string;
-  /** the same title when the visitor gave no name */
   successTitleNoName: string;
   success: string;
   closeLabel: string;
 }
 
-export interface ContactData extends SplitTitle {
+export interface ContactData {
   id: string;
   label: string;
+  titleTop: string;
+  titleAccent: string;
   description: string;
   image: string;
   imageAlt: string;
-  /** title of the charcoal card with the studio's details */
   infoTitle: string;
   form: EnquiryFormData;
 }

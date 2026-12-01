@@ -83,16 +83,28 @@
         {
           "id": "quick-links",
           "title": "Quick Links",
-          "linkIds": ["home", "about", "services"]
+          "linkIds": [
+            "home",
+            "about",
+            "services"
+          ]
         },
         {
           "id": "explore",
           "title": "Explore",
-          "linkIds": ["projects", "why-us", "testimonials"]
+          "linkIds": [
+            "projects",
+            "why-us",
+            "testimonials"
+          ]
         }
       ],
       "contactTitle": "Get in Touch",
-      "contactIds": ["address", "phone", "email"],
+      "contactIds": [
+        "address",
+        "phone",
+        "email"
+      ],
       "copyrightText": "© {year} Arcvana Studio. All Rights Reserved. Powered by {poweredBy}.",
       "poweredBy": {
         "label": "Lestow",
@@ -195,7 +207,7 @@
                   "text": "Thoughtful, sustainable design that turns your vision into reality."
                 }
               ],
-              "experience": {
+              "badge": {
                 "value": "12+",
                 "label": "Years of\ndesign & build"
               },
@@ -455,20 +467,20 @@
                   },
                   "service": {
                     "placeholder": "Service *",
-                    "icon": "TbLayoutGrid",
-                    "options": [
-                      "Architecture",
-                      "Interior Design",
-                      "Space Planning",
-                      "Construction",
-                      "Not sure yet"
-                    ]
+                    "icon": "TbLayoutGrid"
                   },
                   "message": {
                     "placeholder": "Your project (optional)",
                     "icon": "TbMessage2"
                   }
                 },
+                "serviceOptions": [
+                  "Architecture",
+                  "Interior Design",
+                  "Space Planning",
+                  "Construction",
+                  "Not sure yet"
+                ],
                 "button": "Send Message",
                 "sending": "Sending...",
                 "note": "No spam, ever.",

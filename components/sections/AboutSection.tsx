@@ -24,8 +24,8 @@ export const AboutSection = ({ data }: { data?: AboutData }) => {
         >
           <Image src={data.image} alt={data.imageAlt} fill quality={85} sizes="(min-width: 1024px) 55vw, (min-width: 640px) 44rem, 92vw" className="object-cover" />
           <p className="absolute left-0 top-0 flex flex-col rounded-br-lg bg-[var(--color-brass)] px-5 py-4 text-[var(--color-white)] sm:px-7 sm:py-5 lg:bottom-0 lg:top-auto lg:rounded-br-none lg:rounded-tr-[0.8rem] lg:px-[3rem] lg:py-[2.6rem]">
-            <span className="font-display text-[2.2rem] font-light leading-none sm:text-[2.8rem] lg:text-[5.2rem]">{data.experience.value}</span>
-            <span className="mt-1.5 whitespace-pre-line font-sans text-[0.8rem] font-semibold leading-snug sm:text-[0.9rem] lg:mt-[0.8rem] lg:text-[1.25rem]">{data.experience.label}</span>
+            <span className="font-display text-[2.2rem] font-light leading-none sm:text-[2.8rem] lg:text-[5.2rem]">{data.badge.value}</span>
+            <span className="mt-1.5 whitespace-pre-line font-sans text-[0.8rem] font-semibold leading-snug sm:text-[0.9rem] lg:mt-[0.8rem] lg:text-[1.25rem]">{data.badge.label}</span>
           </p>
         </div>
 
