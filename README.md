@@ -32,7 +32,7 @@ Then open [http://localhost:3000](http://localhost:3000).
 | `components/common` | header and footer |
 | `components/sections` | the sections of the page |
 | `components/ui` | shared parts: icons, logo, buttons, headings, helpers |
-| `public/images` | photos and logo marks |
+| `public/images` | photos and the logo (dark and light) |
 
 ## Good to know
 

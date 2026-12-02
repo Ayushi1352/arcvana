@@ -12,12 +12,11 @@
       "lang": "en"
     },
     "company": {
-      "logoText": "Arcvana",
-      "logoSubtext": "Architecture & Interiors",
-      "logoMark": "/images/arcvana-mark.svg",
-      "logoMarkLight": "/images/arcvana-mark-light.svg",
-      "logoMarkWidth": 48,
-      "logoMarkHeight": 48,
+      "logo": "/images/arcvana-logo.png",
+      "logoLight": "/images/arcvana-logo-light.png",
+      "logoAlt": "Arcvana Architecture & Interiors",
+      "logoWidth": 990,
+      "logoHeight": 169,
       "contactItems": [
         {
           "id": "address",
